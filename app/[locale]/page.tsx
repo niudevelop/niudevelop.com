@@ -1,0 +1,20 @@
+import Contact from "./components/Contact";
+import Hero from "./components/Hero";
+import HorizontalRule from "./components/HorizontalRule";
+import Projects from "./components/Projects";
+import Skills from "./components/Skills";
+
+export default function Home({ params: { locale } }: { params: { locale: string } }) {
+  console.log("HOME", locale);
+  return (
+    <main className="max-w-4xl mx-auto">
+      <Hero />
+      <HorizontalRule />
+      <Projects locale={locale} />
+      <HorizontalRule />
+      <Skills />
+      <HorizontalRule />
+      <Contact />
+    </main>
+  );
+}

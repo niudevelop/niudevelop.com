@@ -1,0 +1,39 @@
+import Link from "next/link";
+
+export default function Footer() {
+  const year = new Date().getFullYear();
+  return (
+    <footer id="footer" className="bg-teal-700 text-white text-xl">
+      <section className="max-w-4xl mx-auto p-4 flex flex-col sm:flex-row sm:justify-between">
+        <address>
+          <h2>Niron Uthayakumar</h2>
+          Horster Straße 88
+          <br />
+          41238 Mönchengladbach
+          <br />
+          Email:
+          <Link href="mailto:info@niudevelop.com">info@niudevelop.com</Link>
+          <br />
+          Phone: <Link href="tel:+491735956573">0173/5956573</Link>
+        </address>
+        <nav className="hidden md:flex flex-col gap-2" aria-label="footer">
+          <Link href="#projects" className="hover:opacity-90">
+            Projects
+          </Link>
+          <Link href="#skills" className="hover:opacity-90">
+            Skills
+          </Link>
+          <Link href="#contact" className="hover:opacity-90">
+            Contact
+          </Link>
+        </nav>
+        <div className="flex flex-col sm:gap-2">
+          <p className="text-right">
+            Copyright &copy; <span id="year">{year}</span>
+          </p>
+          <p className="text-right">All Rights Reserved</p>
+        </div>
+      </section>
+    </footer>
+  );
+}
