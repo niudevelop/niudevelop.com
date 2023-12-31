@@ -6,7 +6,7 @@ keywords:
     "SAP PPM, Projektportfoliomanagement, kundenspezifische Erweiterungen, Prozessoptimierung, Projektmanagement, Trailerherstellung, Transportlösungen",
   ]
 startDate: "2018-09-18"
-endDate: ""
+endDate: "ongoing"
 status: "laufend"
 ---
 

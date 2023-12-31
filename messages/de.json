@@ -4,5 +4,12 @@
         "span": "Zukunft von Geschäftslösungen",
         "h2_2": " mit Expertise und Innovation gestalten...",
         "p": "Als erfahrener SAP ABAP Senior-Entwickler bringe ich ein reichhaltiges Spektrum an technischem Wissen und innovativen Lösungen in den Vordergrund der Unternehmens-Technologie."
+    },
+    "Main": {
+        "home": "Home",
+        "about": "Über mich",
+        "projects": "Projekte",
+        "skills": "Skills",
+        "contact": "Kontakt"
     }
 }

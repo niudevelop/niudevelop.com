@@ -1,3 +1,7 @@
-export default function getFormattedDate(dateString: string, options: Intl.DateTimeFormatOptions = { dateStyle: "short" }) {
-  return new Intl.DateTimeFormat("de-DE", options).format(new Date(dateString));
+export default function getFormattedDate(dateString: string, options: Intl.DateTimeFormatOptions = { dateStyle: "short" }, locale: string = "de-DE") {
+  if (isNaN(Date.parse(dateString))) {
+    console.error("Invalid date string:", dateString);
+    return ""; // or some default value
+  }
+  return new Intl.DateTimeFormat(locale, options).format(new Date(dateString));
 }

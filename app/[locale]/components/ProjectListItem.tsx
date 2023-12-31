@@ -11,6 +11,9 @@ export default function ProjectListItem({ project }: Props) {
     year: "numeric",
     month: "long",
   };
+  // console.log(project.id);
+  // console.log("Start: ", project.startDate);
+  // console.log("End: ", project.endDate);
   const startDate = getFormattedDate(project.startDate, options);
   const endDate = project.endDate === "ongoing" ? "ongoing" : getFormattedDate(project.endDate, options);
 
@@ -29,16 +32,6 @@ export default function ProjectListItem({ project }: Props) {
           {startDate} - {endDate}
         </p>
       </div>
-      {/* <h3 className="text-2xl md:text-3xl text-center text-slate-900 dark:text-white">
-        <Link className="underline hover:opacity-90" href={`/projects/${project.id}`}>
-          {project.title}
-        </Link>
-      </h3>
-      <p className="hidden sm:block text-2xl md:text-3xl text-center mt-2 text-slate-500 dark:text-slate-400">
-        {startDate} - {endDate}
-      </p>
-      <p className="hidden sm:block text-2xl md:text-3xl text-center mt-2 text-slate-500 dark:text-slate-400">{project.status}</p> */}
-      {/* <p className="sm:hidden text-2xl text-center mt-2 text-slate-500 dark:text-slate-400">{Affordable Exploration}</p> */}
     </li>
   );
 }

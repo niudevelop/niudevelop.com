@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useRef, useState } from "react";
+import { useTranslations } from "next-intl";
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -13,16 +14,18 @@ export default function Navbar() {
     mobileMenu.current?.classList.toggle("flex");
     mobileMenu.current?.classList.toggle("hidden");
   };
+  const t = useTranslations("Main");
 
   return (
     <header className="bg-teal-700 text-white sticky top-0 z-10">
       <section className="max-w-4xl mx-auto p-4 flex justify-between items-center">
         <h1 className="text-3xl font-medium">
-          <Link href="/#hero"> 💻 niudevelop</Link>
+          <Link href="/#hero"> 💻 &lt;niudevelop /&gt;</Link>
         </h1>
         <div>
           <button
             ref={hamburgerButton}
+            aria-label="Toggle Menu"
             id="hamburger-button"
             className="text-3xl md:hidden cursor-pointer relative w-8 h-8"
             onClick={(e) => toggleMenu()}>
@@ -31,13 +34,13 @@ export default function Navbar() {
           </button>
           <nav className="hidden md:block space-x-8 text-xl" aria-label="main">
             <Link href="/#projects" className="hover:opacity-90">
-              Projects
+              {t("projects")}
             </Link>
             <Link href="/#skills" className="hover:opacity-90">
-              Skills
+              {t("skills")}
             </Link>
             <Link href="/#contact" className="hover:opacity-90">
-              Contact Me
+              {t("contact")}
             </Link>
           </nav>
         </div>
@@ -50,16 +53,16 @@ export default function Navbar() {
         {/* <!-- <button className="text-8xl self-end px-6">&times;</button> --> */}
         <nav className="flex flex-col min-h-screen items-center py-8" aria-label="mobile">
           <Link href="/#hero" className="w-full text-center py-6 hover:opacity-90">
-            Home
+            {t("home")}
           </Link>
           <Link href="/#projects" className="w-full text-center py-6 hover:opacity-90">
-            Projects
+            {t("projects")}
           </Link>
           <Link href="/#skills" className="w-full text-center py-6 hover:opacity-90">
-            Skills
+            {t("skills")}
           </Link>
           <Link href="/#contact" className="w-full text-center py-6 hover:opacity-90">
-            Contact Me
+            {t("contact")}
           </Link>
           <Link href="/#footer" className="w-full text-center py-6 hover:opacity-90">
             Legal

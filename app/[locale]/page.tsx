@@ -3,9 +3,11 @@ import Hero from "./components/Hero";
 import HorizontalRule from "./components/HorizontalRule";
 import Projects from "./components/Projects";
 import Skills from "./components/Skills";
+import { unstable_setRequestLocale } from "next-intl/server";
 
 export default function Home({ params: { locale } }: { params: { locale: string } }) {
-  console.log("HOME", locale);
+  // console.log("HOME", locale);
+  unstable_setRequestLocale(locale);
   return (
     <main className="max-w-4xl mx-auto">
       <Hero />

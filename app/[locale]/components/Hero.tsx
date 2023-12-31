@@ -20,7 +20,7 @@ export default function Hero() {
         </p>
         <p className="max-w-md text-2xl mt-4 text-center sm:text-left text-slate-700 dark:text-slate-400">Think niudevelop.</p>
       </article>
-      <Image className="w-1/2" src="/images/niudevelop.png" alt="Picture of Niron Uthayakumar" width={200} height={200} priority={true} />
+      <Image className="w-1/2" src="/images/niudevelop.png" alt="Cartoonish picture of Niron Uthayakumar" width={200} height={200} priority={true} />
     </section>
   );
 }

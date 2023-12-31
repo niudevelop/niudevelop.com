@@ -3,6 +3,8 @@ import { getProjectData, getSortedProjectData } from "@/lib/projects";
 import { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { unstable_setRequestLocale } from "next-intl/server";
+import { unstable_useCacheRefresh } from "react";
 
 type Params = {
   params: {
@@ -13,6 +15,7 @@ type Params = {
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { projectId, locale } = params;
+  // unstable_setRequestLocale(locale);
   const projects = getSortedProjectData(locale);
 
   if (!projects.find((project) => project.id === projectId)) {
@@ -30,14 +33,15 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 
 export default async function Project({ params }: Params) {
   const { projectId, locale } = params;
+  unstable_setRequestLocale(locale);
   const projects = getSortedProjectData(locale);
 
   if (!projects.find((project) => project.id === projectId)) notFound();
   const projectData = await getProjectData(projectId, locale);
-  const options: Intl.DateTimeFormatOptions = {
-    year: "numeric",
-    month: "long",
-  };
+  // const options: Intl.DateTimeFormatOptions = {
+  //   year: "numeric",
+  //   month: "long",
+  // };
   // const startDate = getFormattedDate(projectData.startDate, options);
   // const endDate = projectData.endDate === "ongoing" ? "ongoing" : getFormattedDate(projectData.endDate, options);
   return (
@@ -56,11 +60,13 @@ export default async function Project({ params }: Params) {
   );
 }
 
-// export function generateStaticParams() {
-//   const projects = getSortedProjectData();
-//   return projects.map((project) => ({
-//     params: {
-//       projectId: project.id,
-//     },
-//   }));
-// }
+export function generateStaticParams({ params: { locale } }: Params) {
+  // unstable_setRequestLocale(locale);
+  const projects = getSortedProjectData(locale);
+  return projects.map((project) => ({
+    params: {
+      projectId: project.id,
+      locale: locale,
+    },
+  }));
+}

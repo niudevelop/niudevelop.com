@@ -15,3 +15,7 @@
            [&>div]:rotate-[360deg];
   }
 }
+
+/* img {
+  image-rendering: -webkit-optimize-contrast;
+} */
