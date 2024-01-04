@@ -51,7 +51,7 @@ export default async function Project({ params }: Params) {
         {startDate} - {endDate}
       </p> */}
       <article>
-        <section dangerouslySetInnerHTML={{ __html: projectData.contentHtml }} />
+        <section className="break-words" dangerouslySetInnerHTML={{ __html: projectData.contentHtml }} />
         <p>
           <Link href="/#projects">← Back to home</Link>
         </p>
