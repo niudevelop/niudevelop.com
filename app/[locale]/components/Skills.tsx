@@ -28,9 +28,9 @@ export default function Skills() {
   return (
     <section id="skills" className="p-6 my-12 scroll-mt-20 widescreen:section-min-height tallscreen:section-min-height">
       <h2 className="text-4xl font-bold text-center sm:text-5xl mb-6 text-slate-900 dark:text-white">{t("skills")}</h2>
-      <div className="flex flex-col items-center py-12 sm:py-12 gap-10 border border-solid border-slate-900 dark:border-gray-100 dark:bg-black bg-white col-start-4 col-end-12 p-4 rounded-xl my-4 mr-auto w-full">
+      <div className="flex flex-col items-center py-12 sm:py-12 gap-10 border border-solid border-slate-900 dark:border-gray-100 dark:bg-black bg-white col-start-4 col-end-12 p-4 rounded-xl my-4 mr-auto w-full shadow-lg">
         <h2 className="text-center text-lg font-semibold leading-8 text-black dark:text-white">Certificates</h2>
-        <div className="w-full grid grid-cols-4 place-items-start gap-x-10 sm:grid-cols-4 text-6xl">
+        <div className="w-full grid grid-cols-2 place-items-start gap-x-10 sm:grid-cols-4 text-6xl">
           <div className="flex flex-col items-center ">
             <Link href="https://www.credly.com/badges/5e681ac4-25b0-4a38-a227-05a7b7d1e52c/public_url">
               <Image
@@ -41,7 +41,7 @@ export default function Skills() {
                 priority={true}
               />
             </Link>
-            <p className="text-base text-center  text-black dark:text-white">SAP Certified Development Associate - ABAP with SAP NetWeaver 7.50</p>
+            <p className="text-base text-center text-black dark:text-white">SAP Certified Development Associate - ABAP with SAP NetWeaver 7.50</p>
           </div>
           <div className="flex flex-col items-center">
             <Link href="https://www.credly.com/badges/dd46aaa6-b4a7-4b33-84be-d0a79bec93ab/public_url">
@@ -85,7 +85,7 @@ export default function Skills() {
           </div>
         </div>
       </div>
-      <div className="flex flex-col items-center py-12 sm:py-12 gap-10 border border-solid border-slate-900 dark:border-gray-100 dark:bg-black bg-white col-start-4 col-end-12 p-4 rounded-xl my-4 mr-auto w-full">
+      <div className="flex flex-col items-center py-12 sm:py-12 gap-10 border border-solid border-slate-900 dark:border-gray-100 dark:bg-black bg-white col-start-4 col-end-12 p-4 rounded-xl my-4 mr-auto w-full shadow-lg">
         <h2 className="text-center text-lg font-semibold leading-8 text-black dark:text-white">Enterprise Solutions</h2>
         <div className="w-full grid grid-cols-4 place-items-center gap-x-10 sm:grid-cols-4 text-6xl">
           <div className="flex flex-col items-center">
@@ -110,7 +110,7 @@ export default function Skills() {
           </div>
         </div>
       </div>
-      <div className="flex flex-col items-center py-12 sm:py-12 gap-10  border border-solid border-slate-900 dark:border-gray-100 dark:bg-black bg-white col-start-4 col-end-12 p-4 rounded-xl my-4 mr-auto w-full">
+      <div className="flex flex-col items-center py-12 sm:py-12 gap-10  border border-solid border-slate-900 dark:border-gray-100 dark:bg-black bg-white col-start-4 col-end-12 p-4 rounded-xl my-4 mr-auto w-full shadow-lg">
         <h2 className="text-center text-lg font-semibold leading-8 text-black dark:text-white">Programming Languages</h2>
         <div className="w-full grid grid-cols-2 place-items-center gap-x-10 gap-y-10 sm:grid-cols-4 text-6xl">
           <div className="flex flex-col items-center">
@@ -139,7 +139,7 @@ export default function Skills() {
           </div>
         </div>
       </div>
-      <div className="flex flex-col items-center py-12 sm:py-12 gap-10  border border-solid border-slate-900 dark:border-gray-100 dark:bg-black bg-white col-start-4 col-end-12 p-4 rounded-xl my-4 mr-auto w-full">
+      <div className="flex flex-col items-center py-12 sm:py-12 gap-10  border border-solid border-slate-900 dark:border-gray-100 dark:bg-black bg-white col-start-4 col-end-12 p-4 rounded-xl my-4 mr-auto w-full shadow-lg">
         <h2 className="text-center text-lg font-semibold leading-8 text-black dark:text-white">Front-End Technologies (Web Development)</h2>
         <div className="w-full grid grid-cols-2 place-items-center gap-x-10 gap-y-10 sm:grid-cols-3 text-6xl">
           <div className="flex flex-col items-center">
@@ -160,7 +160,7 @@ export default function Skills() {
           </div>
         </div>
       </div>
-      <div className="flex flex-col items-center py-12 sm:py-12 gap-10  border border-solid border-slate-900 dark:border-gray-100 dark:bg-black bg-white col-start-4 col-end-12 p-4 rounded-xl my-4 mr-auto w-full">
+      <div className="flex flex-col items-center py-12 sm:py-12 gap-10  border border-solid border-slate-900 dark:border-gray-100 dark:bg-black bg-white col-start-4 col-end-12 p-4 rounded-xl my-4 mr-auto w-full shadow-lg">
         <h2 className="text-center text-lg font-semibold leading-8 text-black dark:text-white">JavaScript Frameworks and Libraries</h2>
         <div className="w-full grid grid-cols-2 place-items-center gap-x-10 gap-y-10 sm:grid-cols-2 text-6xl">
           <div className="flex flex-col items-center">
@@ -181,7 +181,7 @@ export default function Skills() {
           </div>
         </div>
       </div>
-      <div className="flex flex-col items-center py-12 sm:py-12 gap-10  border border-solid border-slate-900 dark:border-gray-100 dark:bg-black bg-white col-start-4 col-end-12 p-4 rounded-xl my-4 mr-auto w-full">
+      <div className="flex flex-col items-center py-12 sm:py-12 gap-10  border border-solid border-slate-900 dark:border-gray-100 dark:bg-black bg-white col-start-4 col-end-12 p-4 rounded-xl my-4 mr-auto w-full shadow-lg">
         <h2 className="text-center text-lg font-semibold leading-8 text-black dark:text-white">Database Management System</h2>
         <div className="w-full grid grid-cols-2 place-items-center gap-x-10 gap-y-10 sm:grid-cols-4 text-6xl">
           <div className="flex flex-col items-center">

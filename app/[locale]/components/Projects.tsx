@@ -13,7 +13,7 @@ export default function Projects({ locale }: Props) {
       <h2 className="text-4xl font-bold text-center sm:text-5xl mb-6 text-slate-900 dark:text-white">{t("projects")}</h2>
       <ul className="list-none mx-auto my-12 grid grid-cols-2  items-center gap-8 ">
         {projects.map((project) => (
-          <ProjectListItem key={project.id} project={project} />
+          <ProjectListItem key={project.id} project={project} locale={locale} />
         ))}
       </ul>
     </section>

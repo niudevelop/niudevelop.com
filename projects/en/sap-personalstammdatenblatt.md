@@ -25,10 +25,6 @@ Development of an Employee Master Data Sheet in the SAP Smartforms HR module, ta
 - **HR Digitization**: Development of a digital Employee Master Data Sheet.
 - **Efficiency Improvement**: Upgrading personnel management processes.
 
-## Keywords
-
-SAP HR Module, Employee Master Data Digitization, HR Process Optimization, Employee Data Management, Bakery Personnel Administration, SAP Smartforms Solutions, System Integration in Bakery Industry
-
 ## Implementation and Results
 
 The implementation of the SAP Smartforms Employee Master Data Sheet led to significant improvements in HR management processes, enhancing efficiency in the bakery chain's personnel department.

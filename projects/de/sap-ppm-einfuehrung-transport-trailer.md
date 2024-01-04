@@ -1,5 +1,5 @@
 ---
-title: "PPM Einführung in einem führenden Unternehmen der Transport- und Trailerbranche"
+title: "SAP PPM Einführung"
 description: "Einführung und kundenspezifische Erweiterungen von SAP PPM in einem renommierten Unternehmen der Trailer- und Transportbranche"
 keywords:
   [
@@ -32,7 +32,8 @@ Die Umsetzung des Projekts umfasste mehrere Phasen:
 
 1. **Bedarfsanalyse**: Identifizierung der spezifischen Anforderungen des Unternehmens an das SAP PPM-Modul.
 2. **Anpassungsentwicklung**: Entwicklung von kundenspezifischen Erweiterungen und Funktionen.
-3. **Implementierung und Schulung**: Einführung des SAP PPM-Moduls im Unternehmen und Schulung der Mitarbeiter.
+3. **Applikationsschnittstelle**: Entwicklung einer Anwendungsschnittstelle zur Kommunikation mit Teamcenter.
+4. **Implementierung und Schulung**: Einführung des SAP PPM-Moduls im Unternehmen und Schulung der Mitarbeiter.
 
 ## Ergebnisse und Nutzen
 

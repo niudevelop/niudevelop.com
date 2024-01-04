@@ -1,5 +1,5 @@
 ---
-title: "PPM Implementation in a Leading Transportation and Trailer Company"
+title: "SAP PPM Implementation"
 description: "Introduction and custom extensions of SAP PPM in a renowned company in the trailer and transportation industry"
 keywords:
   [
@@ -32,7 +32,8 @@ The project implementation included several phases:
 
 1. **Needs Analysis**: Identifying the company's specific requirements for the SAP PPM module.
 2. **Customization Development**: Developing custom extensions and features.
-3. **Implementation and Training**: Rolling out the SAP PPM module in the company and training the staff.
+3. **Application Interface**: Developing a application interface to communicate with Teamcenter
+4. **Implementation and Training**: Rolling out the SAP PPM module in the company and training the staff.
 
 ## Results and Benefits
 

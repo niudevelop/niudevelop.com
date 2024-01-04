@@ -1,5 +1,5 @@
 ---
-title: "Project Control App Extension: SAPUI5 Cloud Programming and SAP Fiori Elements Extensions"
+title: "Project Control App Extension"
 description: "Extension of the Project Control app with a copy function using SAPUI5 Cloud Technology in a leading software company"
 keywords: ["SAPUI5 Cloud", "SAP Fiori Elements", "Programming", "Copy Function", "Cloud Technology", "Project Control App", "Standard Cloud Software"]
 startDate: "2019-07-01"

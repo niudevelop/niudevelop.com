@@ -1,5 +1,5 @@
 ---
-title: "Erweiterung der Projektsteuerungs-App: SAPUI5 Cloud-Programmierung und SAP Fiori Elements-Erweiterungen"
+title: "Erweiterung der ProjectControl App"
 description: "Erweiterung der Projektsteuerungs-App mit einer Kopierfunktion mittels SAPUI5 Cloud-Technologie in einem führenden Softwareunternehmen"
 keywords:
   ["SAPUI5 Cloud", "SAP Fiori Elements", "Programmierung", "Kopierfunktion", "Cloud-Technologie", "Projektsteuerungs-App", "Standard Cloudsoftware"]

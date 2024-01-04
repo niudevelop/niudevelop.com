@@ -1,9 +1,11 @@
 {
     "Hero": {
-        "h2_1": "Shaping the",
-        "span": "Future of Business Solutions",
-        "h2_2": "with Expertise and Innovation...",
-        "p": "As a seasoned SAP ABAP Senior Developer, I bring a rich tapestry of technical knowledge and innovative solutions to the forefront of enterprise technology."
+        "h2_1": "Hi, I'm Niron,",
+        "h2_2": "a dedicated ",
+        "span": "ABAP Developer",
+        "h2_3": "with Over 10 Years of Experience",
+        "p": "As a seasoned ABAP developer with a core focus on SAP solutions, my expertise extends beyond to include advanced skills in modern programming languages like JavaScript, TypeScript, Python, among others.",
+        "resume": "Resume"
     },
     "Main": {
         "home": "Home",

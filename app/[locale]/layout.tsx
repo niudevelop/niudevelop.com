@@ -6,9 +6,10 @@ import Footer from "./components/Footer";
 import { unstable_setRequestLocale } from "next-intl/server";
 import { NextIntlClientProvider, useMessages } from "next-intl";
 import pick from "lodash/pick";
+import { locales } from "@/navigation";
 
 const inter = Inter({ subsets: ["latin"] });
-const locales = ["en", "de"];
+// const locales = ["en", "de"];
 
 export const metadata: Metadata = {
   title: "niudevelop.com",

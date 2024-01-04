@@ -9,8 +9,8 @@ export default function Home({ params: { locale } }: { params: { locale: string 
   // console.log("HOME", locale);
   unstable_setRequestLocale(locale);
   return (
-    <main className="max-w-4xl mx-auto">
-      <Hero />
+    <main className="max-w-5xl mx-auto">
+      <Hero locale={locale} />
       <HorizontalRule />
       <Projects locale={locale} />
       <HorizontalRule />
