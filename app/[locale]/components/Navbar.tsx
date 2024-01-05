@@ -65,7 +65,7 @@ export default function Navbar() {
             {t("contact")}
           </Link>
           <Link href="/#footer" className="w-full text-center py-6 hover:opacity-90">
-            Legal
+            {t("legal")}
           </Link>
         </nav>
       </section>

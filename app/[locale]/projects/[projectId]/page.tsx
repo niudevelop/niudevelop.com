@@ -4,8 +4,7 @@ import { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { unstable_setRequestLocale } from "next-intl/server";
-import { unstable_useCacheRefresh } from "react";
-
+import { useMessages, useTranslations } from "next-intl";
 type Params = {
   params: {
     projectId: string;
@@ -38,22 +37,14 @@ export default async function Project({ params }: Params) {
 
   if (!projects.find((project) => project.id === projectId)) notFound();
   const projectData = await getProjectData(projectId, locale);
-  // const options: Intl.DateTimeFormatOptions = {
-  //   year: "numeric",
-  //   month: "long",
-  // };
-  // const startDate = getFormattedDate(projectData.startDate, options);
-  // const endDate = projectData.endDate === "ongoing" ? "ongoing" : getFormattedDate(projectData.endDate, options);
+
   return (
     <main className="px-6 py-6 prose prose-xl prose-slate dark:prose-invert mx-auto">
       <h1 className="text-3xl mt-4 mb-0">{projectData.title}</h1>
-      {/* <p className="mt-0">
-        {startDate} - {endDate}
-      </p> */}
       <article>
         <section className="break-words" dangerouslySetInnerHTML={{ __html: projectData.contentHtml }} />
         <p>
-          <Link href="/#projects">← Back to home</Link>
+          <Link href="/#projects">{locale === "de" ? "← Zurück zur Startseite" : "← Back to home"}</Link>
         </p>
       </article>
     </main>

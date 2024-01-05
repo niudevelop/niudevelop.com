@@ -1,5 +1,6 @@
 import { useTranslations } from "next-intl";
 import Link from "next/link";
+import { FaEnvelope } from "react-icons/fa";
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -13,10 +14,10 @@ export default function Footer() {
           <br />
           41238 Mönchengladbach
           <br />
-          Email:
+          <FaEnvelope className="inline" /> &nbsp;
           <Link href="mailto:info@niudevelop.com">info@niudevelop.com</Link>
-          <br />
-          Phone: <Link href="tel:+491735956573">0173/5956573</Link>
+          {/* <br />
+          Phone: <Link href="tel:+491735956573">0173/5956573</Link> */}
         </address>
         <nav className="hidden md:flex flex-col gap-2" aria-label="footer">
           <Link href="/#projects" className="hover:opacity-90">
