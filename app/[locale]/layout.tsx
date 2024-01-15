@@ -3,18 +3,26 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
-import { unstable_setRequestLocale } from "next-intl/server";
+import { getTranslations, unstable_setRequestLocale } from "next-intl/server";
 import { NextIntlClientProvider, useMessages } from "next-intl";
 import pick from "lodash/pick";
 import { locales } from "@/navigation";
 
-const inter = Inter({ subsets: ["latin"] });
-// const locales = ["en", "de"];
-
-export const metadata: Metadata = {
-  title: "niudevelop.com",
-  description: "Niron Uthayakumar - Software Engineer",
+type Params = {
+  params: {
+    locale: string;
+  };
 };
+const inter = Inter({ subsets: ["latin"] });
+
+export async function generateMetadata({ params: { locale } }: Params) {
+  const t = await getTranslations({ locale, namespace: "Metadata" });
+  return {
+    title: t("title"),
+    description: t("description"),
+    keywords: t("keywords"),
+  };
+}
 
 export default function RootLayout({ children, params: { locale } }: { children: React.ReactNode; params: { locale: string } }) {
   unstable_setRequestLocale(locale);
