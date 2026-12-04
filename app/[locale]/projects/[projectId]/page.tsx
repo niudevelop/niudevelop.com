@@ -3,18 +3,17 @@ import { getProjectData, getSortedProjectData } from "@/lib/projects";
 import { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { unstable_setRequestLocale } from "next-intl/server";
-import { useMessages, useTranslations } from "next-intl";
+import { setRequestLocale } from "next-intl/server";
+import { locales } from "@/navigation";
 type Params = {
-  params: {
+  params: Promise<{
     projectId: string;
     locale: string;
-  };
+  }>;
 };
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
-  const { projectId, locale } = params;
-  // unstable_setRequestLocale(locale);
+  const { projectId, locale } = await params;
   const projects = getSortedProjectData(locale);
 
   if (!projects.find((project) => project.id === projectId)) {
@@ -31,8 +30,8 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 }
 
 export default async function Project({ params }: Params) {
-  const { projectId, locale } = params;
-  unstable_setRequestLocale(locale);
+  const { projectId, locale } = await params;
+  setRequestLocale(locale);
   const projects = getSortedProjectData(locale);
 
   if (!projects.find((project) => project.id === projectId)) notFound();
@@ -51,13 +50,7 @@ export default async function Project({ params }: Params) {
   );
 }
 
-export function generateStaticParams({ params: { locale } }: Params) {
-  // unstable_setRequestLocale(locale);
-  const projects = getSortedProjectData(locale);
-  return projects.map((project) => ({
-    params: {
-      projectId: project.id,
-      locale: locale,
-    },
-  }));
+// All projects of all languages (the parent [locale] segment is not passed in here).
+export function generateStaticParams() {
+  return locales.flatMap((locale) => getSortedProjectData(locale).map((project) => ({ locale, projectId: project.id })));
 }

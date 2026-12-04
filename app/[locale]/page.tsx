@@ -3,11 +3,11 @@ import Hero from "./components/Hero";
 import HorizontalRule from "./components/HorizontalRule";
 import Projects from "./components/Projects";
 import Skills from "./components/Skills";
-import { unstable_setRequestLocale } from "next-intl/server";
+import { setRequestLocale } from "next-intl/server";
 
-export default function Home({ params: { locale } }: { params: { locale: string } }) {
-  // console.log("HOME", locale);
-  unstable_setRequestLocale(locale);
+export default async function Home({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+  setRequestLocale(locale);
   return (
     <main className="max-w-5xl mx-auto">
       <Hero locale={locale} />
